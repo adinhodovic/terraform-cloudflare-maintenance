@@ -8,7 +8,7 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "eslint": "^7.4.0"
+    "eslint": "^10.17.0"
   },
   "scripts": {
     "test": "node tests/maintenance.test.js"
